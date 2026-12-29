@@ -2,24 +2,38 @@
 
 The transformer boxes are in `../04-Transformers/`. This folder is what people built on top of that.
 
-This is 6.4, 6.5, and 6.6 from my mentor plan. I will watch first, then add small notes and examples.
-
-## 6.4 History of LLMs
+This week I am on 6.4, History of LLMs.
 
 https://www.youtube.com/watch?v=8fX3rOjTloc
 
-## 6.5 Intro to Large Language Models
+## Timeline
 
-https://www.youtube.com/watch?v=zjkBMFhNj_g
+I already walked most of the old path.
 
-## 6.6 Inside LLMs
+1. NLTK: split and clean the text
+2. Bag of Words and TF-IDF: words as counts
+3. Word2Vec: words as nearby numbers
+4. Transformer: each word looks at the others
+5. LLM: a big transformer that guesses text
 
-https://www.youtube.com/watch?v=wjZofJX0v4M
+Example: `examples/01_timeline.py`
+
+## Two jobs
+
+A later model still does one of two jobs.
+
+Next word: `it saw` -> `dog`. It can only look at words already written.
+
+Fill blank: `it [mask] dog` -> `saw`. It can look left and right.
+
+I already tried both in `../04-Transformers/examples/18_fill_blank.py` and `19_tiny_model.py`.
+
+Example: `examples/02_two_jobs.py`
 
 ## What I understood
 
-I will add this after I watch the videos.
+An LLM is still a transformer. The jump is size, and guessing text instead of only mixing word vectors.
 
 ## Next
 
-Embeddings with an API are in `../../02-Embeddings-and-Vector-DB/`.
+6.5 Intro to Large Language Models. Then 6.6 Inside LLMs.
